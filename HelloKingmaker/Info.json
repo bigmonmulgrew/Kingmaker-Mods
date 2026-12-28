@@ -1,0 +1,8 @@
+{
+  "Id": "HelloKingmaker",
+  "DisplayName": "Hello Kingmaker",
+  "Author": "BigMonMulgrew",
+  "Version": "1.0.0",
+  "AssemblyName": "HelloKingmaker.dll",
+  "EntryMethod": "HelloKingmaker.Main.Load"
+}
